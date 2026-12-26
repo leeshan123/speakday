@@ -1,0 +1,147 @@
+.journey {
+  display: flex;
+  align-items: center;
+  gap: 10px 22px;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: -3px 0 20px;
+}
+.journey li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: 560;
+  color: #64746e;
+}
+.journey b {
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  background: #e6ece8;
+  font-size: 12px;
+}
+.journey li[aria-current] {
+  color: #056e51;
+  font-weight: 740;
+}
+.journey li[aria-current] b {
+  background: #087858;
+  color: white;
+}
+.journey .past b {
+  background: #d5f4e6;
+  color: #08654c;
+}
+.cycleLead,
+.taskLead,
+.skillTag {
+  color: #166a50;
+  font-size: 14px;
+  font-weight: 550;
+}
+.question .taskLead {
+  margin: 0 0 12px;
+}
+.beginPractice {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 14px;
+  background: #eaf8f2;
+  border: 1px solid #c7e9d9;
+  border-radius: 14px;
+  padding: 18px;
+  margin: 20px 0;
+}
+.beginPractice p,
+.mistakeNote p {
+  font-size: 14px;
+  margin: 3px 0 0;
+}
+.beginPractice p {
+  color: #416759;
+}
+.mistakeNote {
+  font-size: 14px;
+  margin: 15px 0;
+  padding: 13px 16px;
+  border-left: 3px solid #c68a40;
+  background: #fff8ed;
+  color: #714918;
+  border-radius: 0 9px 9px 0;
+}
+.mistakeNote span {
+  display: inline-block;
+  margin-left: 12px;
+}
+.paceClock {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 15px;
+  margin-bottom: 15px;
+  color: #12624a;
+}
+.paceClock progress {
+  height: 9px;
+  flex: 1;
+  accent-color: #087858;
+}
+.paceClock small {
+  width: 100%;
+  color: #5e716a;
+}
+@media (max-width: 600px) {
+  .journey {
+    gap: 10px 12px;
+  }
+  .journey li {
+    font-size: 13px;
+    gap: 5px;
+  }
+  .journey b {
+    width: 19px;
+    height: 19px;
+  }
+  .mistakeNote span {
+    display: block;
+    margin-left: 0;
+  }
+  .beginPractice button {
+    width: 100%;
+  }
+}
+.hero p.heroMethod {
+  font-size: 14px;
+  font-weight: 620;
+  color: #21634d;
+  margin-top: 5px;
+}
+.tile.inReview {
+  border-color: #b1dbd1;
+  background: #f3faf7;
+}
+.tile.inReview > span {
+  color: #0c755b;
+}
+.dailyChallenge {
+  margin-top: 22px;
+  gap: 14px;
+}
+.dailyChallenge p {
+  color: var(--sub);
+  font-size: 14px;
+  margin: 5px 0 0;
+}
+.dailySession {
+  max-width: 760px;
+  margin: auto;
+}
+.question > textarea + .record {
+  margin: 13px 0;
+}

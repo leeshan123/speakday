@@ -1,0 +1,50 @@
+{
+  "channels": {
+    "UCZ_njPaFCKrZcMQV6VFK6sw": "제이크 토익스피킹",
+    "UCYiPu0WL1I-_3kkyOEz6sSQ": "토익스피킹 트레이너"
+  },
+  "exams": [
+    {
+      "id": "local-01",
+      "title": "오피스와 일상 · 실전 연습 1회",
+      "channel": "사이트 자체 연습",
+      "published": "",
+      "verified": "2026-12-25",
+      "topics": [
+        "Welcome to Harbor Street Library. Starting this Saturday, the reading room will open an hour earlier. Visitors can reserve a desk online or speak with a member of staff at the front counter. Please bring your library card and arrive at least ten minutes before your reservation.",
+        "Thank you for joining our walking tour. Our first stop is an outdoor market where local artists sell handmade gifts. You will have forty minutes to explore the stalls and enjoy a snack. We will meet again by the fountain before we continue to the railway museum.",
+        "밝은 회의실에서 두 사람이 테이블에 앉아 있고, 한 사람은 보드 앞에서 설명하고 있다. 컵과 노트북이 보인다.",
+        "도심에서 두 사람이 횡단보도를 건너고 있다. 뒤에는 버스와 높은 건물이 있다.",
+        "How do you usually get to work or school, and how long does it take?",
+        "What do you like to do while you are on a bus or train?",
+        "Which improvement to public transportation would help you most, lower fares or more frequent service? Explain why.",
+        "What time does the first workshop start, and where will it take place?",
+        "I heard that the photography workshop has been canceled. Is that true?",
+        "Could you tell me about all the workshops that will be held in the afternoon?",
+        "Do you agree or disagree that employees should be allowed to choose their own working hours? Give specific reasons or examples to support your opinion."
+      ],
+      "schedule": [
+        [
+          "09:00 – 10:00",
+          "Creative writing",
+          "Room A"
+        ],
+        [
+          "10:30 – 11:30",
+          "Photography",
+          "Room B"
+        ],
+        [
+          "13:00 – 14:00",
+          "Drawing for beginners",
+          "Room A"
+        ],
+        [
+          "15:00 – 16:30",
+          "Making pottery",
+          "Room C"
+        ]
+      ]
+    }
+  ]
+}

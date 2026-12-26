@@ -1,0 +1,240 @@
+.recall {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  overflow-wrap: anywhere;
+}
+.recall > *,
+.recallProgress li {
+  min-width: 0;
+}
+.recall p,
+.recall details,
+.recall .controls {
+  margin: 0;
+}
+.recall .controls .primary {
+  margin-left: auto;
+  min-width: 136px;
+}
+.recall h2:focus,
+.recall h3:focus {
+  outline: none;
+}
+.recall h2,
+.recall h3 {
+  scroll-margin-block-start: 132px;
+}
+.recall .link {
+  justify-self: start;
+}
+.recallProgress {
+  padding-bottom: 18px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid var(--border);
+  font-variant-numeric: tabular-nums;
+}
+.recallProgress .split {
+  font-size: 16px;
+  font-weight: 680;
+}
+.recallProgress .split span,
+.recallStage,
+.recallReference b,
+.recallFinish > svg {
+  color: var(--accent);
+}
+.recallProgress ol {
+  display: flex;
+  padding: 0;
+  margin: 12px 0 0;
+  gap: 12px;
+  list-style: none;
+}
+.recallProgress li {
+  flex: 1;
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 7px;
+  color: #63736d;
+  font-size: 13px;
+}
+.recallProgress li[aria-current] {
+  font-weight: 690;
+  color: #076849;
+}
+.recallProgress li span,
+.recallStage,
+.recallCheck,
+.recallHint {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.recallProgress small {
+  font-size: 12px;
+  white-space: nowrap;
+}
+.recallProgress progress {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 6px;
+  border: none;
+  border-radius: 4px;
+  overflow: hidden;
+  appearance: none;
+  background: #e8eee9;
+  accent-color: var(--accent);
+}
+.recallProgress progress::-webkit-progress-bar {
+  background: #e8eee9;
+}
+.recallProgress progress::-webkit-progress-value {
+  background: var(--accent);
+}
+.recallProgress progress::-moz-progress-bar {
+  background: var(--accent);
+}
+.recallStage {
+  font-weight: 680;
+  font-size: 14px;
+}
+.recallPrompt {
+  font-size: clamp(21px, 4.3cqw, 27px);
+  line-height: 1.5;
+  white-space: pre-line;
+}
+.recall textarea,
+.recallMine p {
+  font-size: 17px;
+  line-height: 1.6;
+  letter-spacing: -0.01em;
+}
+.recallCheck {
+  color: #38564d;
+  cursor: pointer;
+  min-height: 34px;
+}
+.recallCheck input {
+  flex-shrink: 0;
+  margin: 0 2px 0 0;
+}
+.recallHint {
+  align-items: flex-start;
+  padding: 14px;
+  border-radius: 12px;
+  background: #fff7e7;
+  color: #745118;
+  font-size: 14px;
+}
+.recallHint strong {
+  font-size: 16px;
+}
+.recallMine,
+.recallReference {
+  display: grid;
+  gap: 6px;
+}
+.recallMine h3,
+.recallReference > strong {
+  color: #566e64;
+  font-size: 14px;
+}
+.recallReference {
+  border-radius: 14px;
+  background: var(--soft);
+  padding: 18px;
+  font-size: 14px;
+}
+.recallReference .english {
+  font-size: 19px;
+}
+.recallReference b {
+  font-size: 16px;
+}
+.recallReference .icon {
+  display: inline-flex;
+  vertical-align: middle;
+}
+.recallChoices,
+.recallScores {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.recallChoices button {
+  padding-inline: 8px;
+}
+.recallFinish {
+  text-align: center;
+}
+.recallFinish h2 {
+  margin: 10px 0 4px;
+  font-size: 23px;
+}
+.recallScores {
+  margin: 22px 0;
+  padding: 18px 0;
+  background: var(--soft);
+  border-radius: 15px;
+}
+.recallScores div + div {
+  border-left: 1px solid #d2e5db;
+}
+.recallScores dt {
+  font-size: 14px;
+  color: #466558;
+}
+.recallScores dd {
+  margin: 4px 0 0;
+  font-size: 27px;
+  font-weight: 740;
+}
+.recall details.recallLog {
+  text-align: left;
+  margin-top: 26px;
+}
+.recallLog summary {
+  color: var(--accent);
+}
+.recallLog article {
+  padding: 18px 0;
+  border-top: 1px solid var(--border);
+}
+.recallLog strong {
+  font-size: 14px;
+}
+.recallLog h3 {
+  margin: 6px 0;
+}
+.recallLog audio {
+  margin-top: 10px;
+}
+@container (max-width: 425px) {
+  .recallProgress li {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .recall .controls {
+    gap: 6px;
+  }
+  .recall .controls button {
+    min-width: 0;
+    flex: 1;
+    padding-inline: 4px;
+  }
+  .recallChoices {
+    grid-template-columns: 1fr 1fr;
+  }
+  .recallChoices .primary {
+    grid-column: 1 / -1;
+  }
+  .recallScores {
+    gap: 0;
+  }
+  .recallScores dt {
+    font-size: 13px;
+  }
+}

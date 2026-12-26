@@ -1,0 +1,240 @@
+.masteryGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 22px;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.masteryGrid .card {
+  min-width: 0;
+}
+.masteryGrid .helper {
+  margin-top: 14px;
+}
+.masteryBar {
+  margin: 23px 0 14px;
+  height: 10px;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  gap: 2px;
+}
+.masteryLevels {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3px 12px;
+}
+.masteryLevels button,
+.masteryMarker,
+.masteryCount label,
+.masteryTip {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.masteryLevels button {
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 9px 5px;
+  border-radius: 8px;
+}
+.masteryMarker i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.masteryErrorRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 72px 85px;
+  gap: 8px;
+  align-items: center;
+  text-align: right;
+  width: 100%;
+  font-weight: 480;
+  font-size: 14px;
+  min-height: 35px;
+  border-top: 1px solid var(--border);
+  color: #576a62;
+}
+.masteryErrorRow > :first-child {
+  text-align: left;
+}
+.masteryErrorRow:has(> :nth-child(2):last-child) {
+  grid-template-columns: minmax(0, 1fr) 72px;
+}
+.masteryErrorRow strong {
+  color: var(--ink);
+}
+.masteryErrorRow button {
+  min-height: 35px;
+  text-align: right;
+}
+.masteryErrorRow button:first-of-type,
+.masteryDetails b {
+  color: var(--accent);
+}
+.masteryLevels button:hover,
+.masteryErrorRow button:not(:disabled):hover {
+  background: var(--soft);
+}
+.masteryHeading {
+  margin-top: 7px;
+  border-top: 0;
+  font-size: 13px;
+}
+.masteryAll {
+  grid-column: 1 / -1;
+}
+.masteryAll h2 {
+  scroll-margin-top: 18px;
+}
+.masteryAll h2:focus {
+  outline: none;
+}
+.masteryFilters {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.7fr) minmax(0, 1fr);
+  gap: 10px;
+  margin: 20px 0 12px;
+}
+.masteryFilters > div {
+  position: relative;
+  min-width: 0;
+}
+.masteryFilters svg {
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--sub);
+  pointer-events: none;
+}
+.masteryFilters input[type='search'] {
+  padding-left: 37px;
+}
+.masteryCount {
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+.masteryCount label {
+  cursor: pointer;
+}
+.masteryItem {
+  margin: 0;
+  border-top: 1px solid var(--border);
+}
+.masteryItem summary {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr) auto 18px;
+  gap: 12px;
+  align-items: center;
+  padding: 15px 0;
+  line-height: 1.55;
+  color: var(--ink);
+}
+.masteryItem summary::-webkit-details-marker {
+  display: none;
+}
+.masteryItem summary svg {
+  grid-column: 4;
+  color: var(--sub);
+}
+.masteryItem[open] > summary {
+  margin-bottom: 0;
+}
+.masteryText {
+  font-size: 15px;
+}
+.masteryText small {
+  display: block;
+  font-size: 12px;
+  color: var(--sub);
+  margin-bottom: 2px;
+}
+.masteryDue {
+  color: #996425;
+  font-size: 13px;
+}
+.masteryDetails {
+  padding: 20px;
+  margin: 0 0 18px 92px;
+  border-radius: 14px;
+  background: #f6f9f7;
+  font-size: 14px;
+}
+.masteryDetails .english {
+  min-width: 0;
+}
+.masteryDetails dl {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  padding: 14px 0;
+  border-block: 1px solid var(--border);
+}
+.masteryDetails dt {
+  color: #5b7066;
+  font-size: 13px;
+}
+.masteryDetails dd {
+  margin: 4px 0 0;
+  font-weight: 650;
+}
+.masteryTip {
+  align-items: flex-start;
+  color: #12634d;
+}
+.masteryTip svg {
+  margin-top: 4px;
+}
+@media (max-width: 910px) {
+  .masteryGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin-top: 16px;
+  }
+  .masteryDetails {
+    margin-left: 0;
+  }
+}
+@media (max-width: 640px) {
+  .masteryFilters {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
+  .masteryFilters > div {
+    grid-column: 1 / -1;
+  }
+  .masteryFilters select {
+    padding-inline: 8px;
+    font-size: 14px;
+  }
+  .masteryItem summary {
+    grid-template-columns: minmax(0, 1fr) auto 18px;
+    gap: 7px;
+  }
+  .masteryItem summary svg {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .masteryItem .masteryDue {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .masteryText {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+  .masteryDetails {
+    padding: 16px;
+  }
+  .masteryDetails dl,
+  .masteryLevels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .masteryErrorRow {
+    grid-template-columns: minmax(0, 1fr) 55px 72px;
+  }
+}

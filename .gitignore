@@ -10,6 +10,7 @@
 !/package-lock.json
 !/requirements.in
 !/requirements.txt
+!/pytest.ini
 
 !/client/
 /client/*
@@ -35,9 +36,16 @@
 !/scripts/setup.sh
 !/scripts/verify.sh
 !/scripts/check_public.py
+!/scripts/build-app.sh
+!/macos/
+/macos/*
+!/macos/Speakday.swift
+!/macos/Info.plist
+!/macos/AppIcon.swift
 !/tests/
 /tests/*
 !/tests/test_demo.py
+!/tests/test_desktop.py
 !/tests/test_voice_model.py
 !/tests/test_speech.py
 !/tests/test_recognition.py
